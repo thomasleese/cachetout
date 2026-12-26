@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.2
+
+- Python and various third party dependencies have been updated.
+
 ## v0.3.1
 
 - API documentation is now published online alongside each release.
